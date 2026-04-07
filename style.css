@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.resume {
+    display: flex;
+    width: 85%;
+    margin: 40px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 30%;
+    background: linear-gradient(180deg, #1f1c2c, #928dab);
+    color: white;
+    padding: 30px;
+}
+
+.sidebar h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.role {
+    font-size: 14px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.block {
+    margin-bottom: 25px;
+}
+
+.block h3 {
+    margin-bottom: 10px;
+    color: #ffd369;
+}
+
+.block ul {
+    list-style: none;
+}
+
+.block ul li {
+    margin-bottom: 6px;
+}
+
+/* MAIN CONTENT */
+.main {
+    width: 70%;
+    padding: 30px;
+    background: #f9f9fb;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #5a4fcf;
+}
+
+.card ul {
+    margin-left: 20px;
+}
